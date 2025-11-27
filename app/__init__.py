@@ -1,0 +1,1 @@
+"""Vector Database API application."""
